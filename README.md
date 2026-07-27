@@ -2,6 +2,9 @@
 
 A modern, fully responsive technical blogging website built with **HTML5** and **CSS3** only. No JavaScript, no frameworks—pure static site suitable for GitHub Pages.
 
+## Live Site
+https://tholkappiyan-vst.github.io/blogofopensource/
+
 ## Purpose
 
 This website is a personal technical publication where I share practical software engineering knowledge gained from building projects, solving real‑world problems, and contributing to open source. Every article links to its corresponding GitHub repository for deeper exploration.
