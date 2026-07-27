@@ -1,0 +1,359 @@
+/* ==========================================================================
+   Base Styles & Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ==========================================================================
+   Layout & Typography
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+    color: #0a2a5c; /* dark blue */
+}
+p {
+    margin-bottom: 1rem;
+}
+ul, ol {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+nav .nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+/* ==========================================================================
+   Header & Navigation
+   ========================================================================== */
+.site-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.site-header .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #0a2a5c;
+}
+.tagline {
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 0.25rem;
+}
+.nav a {
+    font-weight: 500;
+    color: #555;
+    transition: color 0.2s;
+}
+.nav a:hover,
+.nav a.active {
+    color: #0a2a5c;
+}
+
+/* ==========================================================================
+   Hero Section (index.html)
+   ========================================================================== */
+.hero {
+    background: linear-gradient(135deg, #0a2a5c, #1e3a8a);
+    color: #fff;
+    padding: 4rem 0;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero p {
+    font-size: 1.125rem;
+    margin-bottom 2rem;
+    opacity: 0.9;
+}
+.hero .btn {
+    background: #fff;
+    color: #0a2a5c;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+    display: inline-block;
+    margin: 0.5rem;
+    transition: background 0.2s, color 0.2s;
+}
+.hero .btn:hover {
+    background: #e0e0e0;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.btn-primary {
+    background: #0a2a5c;
+    color: #fff;
+}
+.btn-primary:hover {
+    background: #082048;
+}
+.btn-outline {
+    border: 2px solid #0a2a5c;
+    color: #0a2a5c;
+    background: transparent;
+}
+.btn-outline:hover {
+    background: #0a2a5c;
+    color: #fff;
+}
+
+/* ==========================================================================
+   Section Headings
+   ========================================================================== */
+.section-header {
+    text-align: center;
+    padding: 3rem 0 2rem;
+}
+.section-header h2 {
+    font-size: 2rem;
+    margin-bottom 0.5rem;
+}
+.section-header p {
+    color: #666;
+    max-width: 800px;
+    margin-left auto;
+    margin-right auto;
+}
+
+/* ==========================================================================
+   Article Cards (used in index and articles)
+   ========================================================================== */
+.article-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.article-card img {
+    height: 180px;
+    object-fit: cover;
+}
+.article-card .content {
+    flex: 1;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+.article-card h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+}
+.article-card p {
+    flex-grow: 1;
+    margin-bottom: 1rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+.article-card .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #777;
+    margin-top: auto;
+}
+.article-card .meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+.article-card .read-more {
+    align-self: flex-start;
+    font-weight: 600;
+    color: #0a2a5c;
+    transition: color 0.2s;
+}
+.article-card .read-more:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   Grid Layouts
+   ========================================================================== */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+/* ==========================================================================
+   Featured / Latest Sections
+   ========================================================================== */
+.featured, .latest, .categories, .why, .recent, .newsletter {
+    padding: 3rem 0;
+    background: #fff;
+}
+.featured:nth(even),
+.latest:nth(even),
+.categories:nth(even),
+.why:nth(even),
+.recent:nth(even),
+.newsletter:nth(even) {
+    background: #f9f9f9;
+}
+
+/* ==========================================================================
+   Callout / Quote
+   ========================================================================== */
+.blockquote {
+    border-left: 4px solid #0a2a5c;
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    color: #555;
+}
+
+/* ==========================================================================
+   Forms (Newsletter)
+   ========================================================================== */
+.newsletter form {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.newsletter input[type="email"] {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.newsletter button {
+    padding: 0.75rem 1.5rem;
+    background: #0a2a5c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.newsletter button:hover {
+    background: #082048;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+    background-color: #0a2a5c;
+    color: #fff;
+    padding: 3rem 0 1.5rem;
+}
+.site-footer .footer-cols {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-bottom: 2rem;
+}
+.site-footer h3,
+.site-footer h4 {
+    color: #fff;
+    margin-bottom: 1rem;
+}
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+}
+.site-footer li {
+    margin-bottom: 0.5rem;
+}
+.site-footer a {
+    color: #cbd5e0;
+    transition: color 0.2s;
+}
+.site-footer a:hover {
+    color: #fff;
+}
+.site-footer .copyright {
+    text-align: center;
+    font-size: 0.875rem;
+    opacity: 0.8;
+    margin-top: 2rem;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+    .nav {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+        margin-top: 1rem;
+    }
+    .section-header h2 {
+        font-size: 1.75rem;
+    }
+    .article-card .meta {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
