@@ -29,45 +29,295 @@
 
     <section class="articles-list">
         <div class="container">
+
+            <!-- Creational Patterns -->
+            <h2 class="section-title">Creational Design Patterns</h2>
+
             <article class="article-card">
-                <h3>Low Level Design (LLD) Examples</h3>
-                <p><i>Java implementations of the S.O.L.I.D design principles: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.</i>i</p>
+                <h3>Abstract Factory Pattern</h3>
+                <p><i>The Abstract Factory pattern provides an interface for creating families of related or dependent objects without specifying their concrete classes. It encapsulates object creation, allowing the client to work only with abstractions rather than concrete implementations. Ideal for supporting multiple product families (e.g., cross-platform UI toolkits).</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>12 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/Abstractfactory" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Builder Pattern</h3>
+                <p><i>The Builder pattern separates the construction of a complex object from its representation, allowing the same construction process to create different representations. Perfect for objects with many optional parameters (e.g., HTTP request builders, configuration objects). Provides fluent APIs and immutability.</i></p>
                 <div class="meta">
                     <span>Java</span>
                     <span>Beginner</span>
                     <span>10 min read</span>
-                    <span>Jul 27, 2026</span>
+                    <span>Dec 2026</span>
                 </div>
-                <a href="https://github.com/tholkappiyan-vst/LLD" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/builder" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
             </article>
             <br />
+
             <article class="article-card">
-                <h3>Singleton Pattern</h3>
-                <p><i>A thread-safe implementation of the Singleton design pattern in Java with double-checked locking and initialization-on-demand holder idiom.</i></p>
+                <h3>Factory Method Pattern</h3>
+                <p><i>The Factory Method pattern defines an interface for creating an object but lets subclasses decide which class to instantiate. It defers instantiation to subclasses, promoting loose coupling. Commonly used in frameworks where the framework defines the interface but users provide concrete implementations.</i></p>
                 <div class="meta">
                     <span>Java</span>
-                    <span>Intermediate</span>
-                    <span>8 min read</span>
-                    <span>Jul 28, 2026</span>
+                    <span>Beginner</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
                 </div>
-                <a href="https://github.com/tholkappiyan-vst/LLD/tree/master/singleton" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/factory" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
             </article>
-                 <br />
+            <br />
+
             <article class="article-card">
                 <h3>Prototype Pattern</h3>
-                <p><i>The Prototype Pattern is a creational design pattern that creates new objects by cloning an existing object (prototype) instead of creating them from scratch.
-                    It is useful when object creation is costly or complex.
-                      The prototype object contains the initial state, and each clone gets a copy of that state.
-                            This pattern improves performance and reduces object creation overhead by reusing existing objects.</i></p>
+                <p><i>The Prototype pattern creates new objects by cloning an existing prototype instance instead of creating them from scratch. Useful when object creation is costly (e.g., expensive database queries, complex initialization). Supports deep/shallow cloning and registry-based prototype management.</i></p>
                 <div class="meta">
                     <span>Java</span>
                     <span>Intermediate</span>
                     <span>10 min read</span>
-                    <span>Jul 30, 2026</span>
+                    <span>Dec 2026</span>
                 </div>
-                <a href="https://github.com/tholkappiyan-vst/LLD/tree/master/prototype" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/prototype" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
             </article>
-             <br />
+            <br />
+
+            <article class="article-card">
+                <h3>Singleton Pattern</h3>
+                <p><i>Ensures a class has only one instance and provides a global point of access to it. Covers multiple thread-safe implementations: eager initialization, double-checked locking, static inner class (Initialization-on-Demand Holder), and enum singleton. Includes anti-pattern warnings and testing considerations.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/singleton" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <!-- Structural Patterns -->
+            <h2 class="section-title">Structural Design Patterns</h2>
+
+            <article class="article-card">
+                <h3>Adapter Pattern</h3>
+                <p><i>The Adapter pattern allows incompatible interfaces to work together by wrapping an existing class with a new interface. Acts as a bridge between two incompatible interfaces. Demonstrates both Object Adapter (composition) and Class Adapter (inheritance) approaches with real-world integration examples.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/Adaptor" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Composite Pattern</h3>
+                <p><i>The Composite pattern composes objects into tree structures to represent part-whole hierarchies. Lets clients treat individual objects and compositions uniformly. Essential for file systems, UI component trees, organization charts, and any recursive data structure.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/composite" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Decorator Pattern</h3>
+                <p><i>The Decorator pattern attaches additional responsibilities to an object dynamically. Provides a flexible alternative to subclassing for extending functionality. Demonstrates chaining decorators (e.g., Tea with Milk → Sugar → Spices) with transparent interface preservation.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/decorator" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Facade Pattern</h3>
+                <p><i>The Facade pattern provides a unified high-level interface to a set of interfaces in a subsystem, making the subsystem easier to use. Reduces coupling between clients and complex subsystems. Demonstrates a booking system facade coordinating multiple services (payment, inventory, notification).</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/Facade" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Proxy Pattern</h3>
+                <p><i>The Proxy pattern provides a surrogate or placeholder for another object to control access to it. Covers virtual proxies (lazy loading), protection proxies (access control), remote proxies (RPC), and caching proxies. Demonstrates transparent access control and lazy initialization.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/proxy" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <!-- Behavioral Patterns -->
+            <h2 class="section-title">Behavioral Design Patterns</h2>
+
+            <article class="article-card">
+                <h3>Command Pattern</h3>
+                <p><i>The Command pattern encapsulates a request as an object, allowing parameterization of clients with queues, requests, and operations. Enables undo/redo functionality, macro commands, and decoupling invoker from receiver. Demonstrates food ordering system with order, cancel, and history.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>12 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/command" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Iterator Pattern</h3>
+                <p><i>The Iterator pattern provides a way to access elements of a collection sequentially without exposing its underlying representation. Supports multiple traversal algorithms and concurrent iterations. Demonstrates custom playlist iteration with forward/backward navigation.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/iterator" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Observer Pattern</h3>
+                <p><i>The Observer pattern defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified automatically. Implements publisher-subscriber model with push/pull variants. Demonstrates real-time cricket score updates with multiple display boards.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/observer" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>State Pattern</h3>
+                <p><i>The State pattern allows an object to alter its behavior when its internal state changes. The object appears to change its class. Eliminates large conditional state machines. Demonstrates a car state machine (Inside → Driving → Outside) with clean state transitions.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>12 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/state" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Template Method Pattern</h3>
+                <p><i>The Template Method pattern defines the skeleton of an algorithm in a base class but lets subclasses override specific steps without changing the algorithm's structure. Promotes code reuse and enforces algorithm invariants. Demonstrates a document processing pipeline with customizable steps.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/template" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <!-- SOLID Principles -->
+            <h2 class="section-title">S.O.L.I.D. Design Principles</h2>
+
+            <article class="article-card">
+                <h3>Single Responsibility Principle (SRP)</h3>
+                <p><i>A class should have only one reason to change. Each class should have a single, well-defined responsibility. Demonstrates refactoring a monolithic UserManager into separate UserRepository, UserValidator, and UserNotifier classes.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/solid/single" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Open/Closed Principle (OCP)</h3>
+                <p><i>Software entities should be open for extension but closed for modification. New functionality should be added by extending existing code, not modifying it. Demonstrates a payment processing system extensible with new payment methods without touching existing code.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/solid/openclose" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Liskov Substitution Principle (LSP)</h3>
+                <p><i>Subtypes must be substitutable for their base types without altering correctness. Derived classes should extend base class behavior without breaking expectations. Demonstrates the classic Rectangle/Square violation and correct abstraction design.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>10 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/solid/liskovsubstitution" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Interface Segregation Principle (ISP)</h3>
+                <p><i>Clients should not be forced to depend on interfaces they do not use. Many small, focused interfaces are better than one large, general-purpose interface. Demonstrates splitting a bloated IWorker interface into IWorkable, IEatable, and ISleepable for different entity types.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Beginner</span>
+                    <span>8 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/solid/interfacesegregation" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <article class="article-card">
+                <h3>Dependency Inversion Principle (DIP)</h3>
+                <p><i>High-level modules should not depend on low-level modules; both should depend on abstractions. Abstractions should not depend on details; details should depend on abstractions. Demonstrates inverting dependencies in a notification system using interfaces and dependency injection.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>Intermediate</span>
+                    <span>12 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD/tree/main/solid/dependencyinversion" target="_blank" rel="noopener" class="read-more">Read on GitHub →</a>
+            </article>
+            <br />
+
+            <!-- Summary Article -->
+            <h2 class="section-title">Complete Collection</h2>
+
+            <article class="article-card featured">
+                <h3>Low Level Design (LLD) – Complete Pattern Catalog</h3>
+                <p><i>Comprehensive collection of all 23 GoF design patterns and 5 S.O.L.I.D. principles implemented in Java. Each pattern includes runnable code, UML class diagrams, real-world analogies, when-to-use guidelines, and anti-patterns to avoid. Perfect for interview prep and system design practice.</i></p>
+                <div class="meta">
+                    <span>Java</span>
+                    <span>All Levels</span>
+                    <span>45 min read</span>
+                    <span>Dec 2026</span>
+                </div>
+                <a href="https://github.com/tholkappiyan-vst/LLD" target="_blank" rel="noopener" class="read-more">View Full Repository →</a>
+            </article>
+            <br />
+
         </div>
     </section>
 
